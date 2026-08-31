@@ -1,19 +1,30 @@
-# 👋 Hey, I'm Neem Lama
+# 👋 Hi, I'm Neem J. Lama
 
-### ☁️ Cloud Engineer | ⚙️ DevOps & DevSecOps | 🔐 Cloud Security Enthusiast
+### ☁️ Cloud Engineer | ⚙️ DevOps | 🔐 DevSecOps
 
-I’m a **B.Sc. CSIT student** passionate about building secure, scalable, and automated cloud infrastructure.
+I'm a **B.Sc. CSIT student** and an aspiring **Cloud / DevOps Engineer** from Nepal.
 
-My current focus is on **AWS, DevOps, DevSecOps, Infrastructure as Code, containers, and cloud security** — with a long-term goal of working as a **Cloud / DevSecOps Engineer**.
+I'm interested in building reliable cloud infrastructure, automating deployments, and applying security practices throughout the development and deployment lifecycle. But I build anything that catches my eye.
+
+I mainly work with **AWS, Linux, Docker, Terraform, CI/CD, and cloud-native technologies**.
 
 ---
 
-## 🚀 What I'm Working With
+## 🚀 What I'm Currently Working On
+
+* ☁️ Building and deploying projects on **AWS**
+* 🏗️ Learning and implementing **Infrastructure as Code with Terraform**
+* 🐳 Working with **Docker and containerized applications**
+* ⚙️ Building **CI/CD pipelines with GitHub Actions**
+* 🔐 Exploring **DevSecOps and Cloud Security**
+* 📚 Preparing for the **AWS Solutions Architect – Associate** certification
+
+---
+
+## 🛠️ Tools & Technologies
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,linux,git,github,githubactions,python,nodejs,react,js,c,cpp&perline=7" />
-
+  <img src="https://skillicons.dev/icons?i=aws,docker,terraform,linux,git,github,githubactions,kubernetes,python,nodejs,react&perline=11" />
 </p>
 
 ### ☁️ Cloud
@@ -30,107 +41,49 @@ My current focus is on **AWS, DevOps, DevSecOps, Infrastructure as Code, contain
 
 ### 💻 Development
 
-`Python` · `JavaScript` · `Node.js` · `React` · `C` · `C++`
+`Python` · `JavaScript` · `Node.js` · `React` · `C` · `C++`  
 
 ---
 
-## 🛠️ What I'm Currently Learning
+## ✍️ Blogs
 
-```text
-AWS
- ├── Solutions Architecture
- ├── Networking
- ├── Security
- └── Serverless
+I write about **AWS, Cloud, DevOps, and things I learn while building projects.**
 
-DevOps
- ├── Docker
- ├── Terraform
- ├── CI/CD
- └── Kubernetes
-
-DevSecOps
- ├── Cloud Security
- ├── Secure CI/CD
- ├── IAM
- └── Infrastructure Security
-```
-
-I believe the best way to learn cloud engineering is to **build real systems**, break them, troubleshoot them, and understand why each component exists.
-
----
-
-## 🔥 Featured Project
-
-### 🔳 QR Code Generator SaaS
-
-A serverless QR code generation application built with modern AWS services.
-
-**Architecture**
-
-```text
-React + Vite
-     │
-     ▼
-   AWS API
-   Gateway
-     │
-     ▼
-   Lambda
-     │
- ┌───┴────┐
- ▼        ▼
-S3     DynamoDB
-```
-
-**Tech Stack**
-
-* ⚛️ React + Vite
-* ☁️ AWS Lambda
-* 🪣 Amazon S3
-* 🗄️ DynamoDB
-* 🔌 API Gateway
-* 🟢 Node.js 22
-* 🐳 Docker
-* 🛠️ AWS SAM
-* 🔄 Git & GitHub
-
-👉 **[View the project](https://github.com/neemlama/qr-generator-saas)**
-
----
-
-## 📚 Things I Like Building
-
-* ☁️ AWS cloud architectures
-* ⚙️ DevOps automation
-* 🔐 Secure cloud infrastructure
-* 🚀 CI/CD pipelines
-* 🐳 Containerized applications
-* 🏗️ Infrastructure as Code
-* 🔌 Serverless applications
-* 🧪 Cloud security labs
-* 🤖 Automation tools
-
----
-
-## 🏆 Certifications & Learning
-
-* ☁️ **AWS Certified Cloud Practitioner**
-* 🎯 Preparing for **AWS Solutions Architect – Associate**
-* 🔐 Exploring **Cloud Security & DevSecOps**
-* ⚙️ Building hands-on AWS projects
-
----
-
-## 📊 GitHub Stats
+* ☁️ **[How AWS Lambda Works: A Beginner-Friendly Guide](YOUR_MEDIUM_ARTICLE_URL)**
+* 🗄️ **[Amazon DynamoDB — Beginner's Guide](YOUR_MEDIUM_ARTICLE_URL)**
+* 🪣 **[Amazon S3 — Beginner's Guide](YOUR_MEDIUM_ARTICLE_URL)**
+* 🖥️ **[Amazon EC2 — Beginner's Guide](YOUR_MEDIUM_ARTICLE_URL)**
+* ⚡ **[AWS SAM — Getting Started](YOUR_MEDIUM_ARTICLE_URL)**
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=neemlama&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neemlama&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-
+  <a href="https://medium.com/@neemlama">
+    <img src="https://img.shields.io/badge/Read%20More%20on%20Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
+  </a>
 </p>
+
+---
+
+## 📫 How to Reach Me
+
+<p align="center">
+  <a href="https://github.com/neemlama">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/neem-j-lama-96a922263/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://medium.com/@lamaneem64">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
+  </a>
+ <a href="https://x.com/NJLamaji">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=neemlama&label=Profile%20Views&style=flat" />
+</p>
+
 
 ---
 
@@ -143,65 +96,3 @@ S3     DynamoDB
 </p>
 
 ---
-
-## 🌐 Find Me Online
-
-<p align="center">
-
-<a href="https://github.com/neemlama">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/neemlama/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://medium.com/@neemlama">
-<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
-</a>
-
-<a href="https://neemlama.com.np">
-<img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-## ✍️ I Also Write About
-
-I document what I learn while working with cloud technologies.
-
-Some topics I've written about:
-
-* ☁️ How AWS Lambda Works
-* 🗄️ Amazon DynamoDB
-* 🪣 Amazon S3
-* 🖥️ Amazon EC2
-* ⚡ AWS SAM
-* 🔐 Cloud Security
-* ⚙️ DevOps & Infrastructure
-
----
-
-## 💭 My Philosophy
-
-> **Don't just learn the technology. Build with it. Break it. Fix it. Understand it.**
-
-I'm constantly experimenting with new technologies and turning what I learn into **projects, documentation, and practical solutions**.
-
----
-
-### 🚀 Currently: Building → Learning → Automating → Securing
-
-<p align="center">
-
-**☁️ Cloud • ⚙️ DevOps • 🔐 DevSecOps • 🏗️ Infrastructure • 💻 Code**
-
-</p>
-
----
-
-<p align="center">
-  <i>Thanks for visiting my profile! ⭐ Feel free to explore my repositories.</i>
-</p>
