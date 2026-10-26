@@ -85,14 +85,5 @@ I write about **AWS, Cloud, DevOps, and things I learn while building projects.*
 </p>
 
 
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=neemlama&theme=tokyonight&hide_border=true"/>
-
-</p>
 
 ---
