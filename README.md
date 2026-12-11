@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Neem J. Lama
 
-### ☁️ Cloud Engineer | ⚙️ DevOps | 🔐 DevSecOps
+### ☁️ Aspiring Cloud Engineer | ⚙️ DevOps
 
 I'm a **B.Sc. CSIT student** and an aspiring **Cloud / DevOps Engineer** from Nepal.
 
@@ -16,7 +16,7 @@ I mainly work with **AWS, Linux, Docker, Terraform, CI/CD, and cloud-native tech
 * 🏗️ Learning and implementing **Infrastructure as Code with Terraform**
 * 🐳 Working with **Docker and containerized applications**
 * ⚙️ Building **CI/CD pipelines with GitHub Actions**
-* 🔐 Exploring **DevSecOps and Cloud Security**
+* 🔐 Exploring **Cloud Security**
 * 📚 Preparing for the **AWS Solutions Architect – Associate** certification
 
 ---
@@ -35,7 +35,7 @@ I mainly work with **AWS, Linux, Docker, Terraform, CI/CD, and cloud-native tech
 
 `Docker` · `Git` · `GitHub Actions` · `CI/CD` · `Terraform` · `Linux`
 
-### 🔐 DevSecOps & Security
+### 🔐 Security
 
 `Cloud Security` · `IAM` · `Security Best Practices` · `Infrastructure Security`
 
