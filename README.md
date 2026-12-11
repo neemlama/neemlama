@@ -49,14 +49,14 @@ I mainly work with **AWS, Linux, Docker, Terraform, CI/CD, and cloud-native tech
 
 I write about **AWS, Cloud, DevOps, and things I learn while building projects.**
 
-* ☁️ **[How AWS Lambda Works: A Beginner-Friendly Guide](YOUR_MEDIUM_ARTICLE_URL)**
-* 🗄️ **[Amazon DynamoDB — Beginner's Guide](YOUR_MEDIUM_ARTICLE_URL)**
-* 🪣 **[Amazon S3 — Beginner's Guide](YOUR_MEDIUM_ARTICLE_URL)**
-* 🖥️ **[Amazon EC2 — Beginner's Guide](YOUR_MEDIUM_ARTICLE_URL)**
-* ⚡ **[AWS SAM — Getting Started](YOUR_MEDIUM_ARTICLE_URL)**
+* ☁️ **[How AWS Lambda Works: A Beginner-Friendly Guide](https://medium.com/@lamaneem64/aws-lambda-explained-how-serverless-functions-work-for-beginners-197e5535ff59)**
+* 🗄️ **[Amazon DynamoDB — Beginner's Guide](https://medium.com/@lamaneem64/dynamodb-guide-a-beginner-friendly-introduction-to-amazon-dynamodb-eaf0016a2b26)**
+* 🪣 **[Amazon S3 — Beginner's Guide](https://medium.com/aws-tip/amazon-s3-guide-a-beginner-friendly-introduction-to-aws-simple-storage-service-f384398b00cd)**
+* 🖥️ **[Amazon EC2 — Beginner's Guide](https://medium.com/@lamaneem64/amazon-ec2-guide-a-beginner-friendly-introduction-to-elastic-compute-cloud-5591ec8e291e)**
+* ⚡ **[AWS SAM — Getting Started](https://medium.com/aws-tip/aws-sam-guide-a-beginner-friendly-introduction-to-serverless-application-model-fc234b6a5030)**
 
 <p align="center">
-  <a href="https://medium.com/@neemlama">
+  <a href="https://medium.com/@lamaneem64">
     <img src="https://img.shields.io/badge/Read%20More%20on%20Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
   </a>
 </p>
